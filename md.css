@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f172a;
+  color: #e5f7ee;
+  line-height: 1.7;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #0f172a;
+  border-bottom: 1px solid #1f7a4a;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #4ade80;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  background: #1f7a4a;
+  color: #eafff3;
+}
+
+header {
+  text-align: center;
+  padding: 90px 20px 70px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  letter-spacing: 0.5px;
+  color: #4ade80;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  color: #a7f3d0;
+}
+
+section {
+  max-width: 900px;
+  margin: 0 auto 70px;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  color: #4ade80;
+  border-left: 4px solid #4ade80;
+  padding-left: 12px;
+}
+
+#about img {
+  display: block;
+  margin: 25px auto;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #4ade80;
+}
+
+#about p {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  color: #d1fae5;
+}
+
+.card {
+  background: #111827;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #1f7a4a;
+  margin-top: 18px;
+}
+
+.timeline {
+  border-left: 2px solid #4ade80;
+  padding-left: 22px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -30px;
+  top: 18px;
+  width: 12px;
+  height: 12px;
+  background: #4ade80;
+  border-radius: 50%;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.box img {
+  width: 220px;
+  border-radius: 12px;
+  border: 1px solid #1f7a4a;
+}
+
+#contact p {
+  color: #bbf7d0;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: #86efac;
+  border-top: 1px solid #1f7a4a;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  .box img {
+    width: 100%;
+    max-width: 320px;
+  }
+}
